@@ -2,6 +2,8 @@
 
 This repository contains the code for "Metadata-Private Access to a Terabyte-Scale Web Archive" by Emma Dauterman, Henry Corrigan-Gibbs, and Nickolai Zeldovich (USENIX Security'27).
 
+> **Warning:** This code is a research prototype and has not received careful code review. It is intended for academic experimentation only and should not be used in production.
+
 Shark is a private web browsing system. Its core is an oblivious block store that lets clients privately fetch data blocks. The repository is organized with the following main components:
 
 - `cmd/` — entry points: the `leader`/`follower` servers, the `proxy` web proxy for browsing, and `plaintext_proxy`/`leaky_proxy` baselines.
