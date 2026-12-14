@@ -1,0 +1,12 @@
+# Lake build output and fetched dependencies
+/.lake/
+/lake-packages/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors / OS
+.DS_Store
+*.swp
+.vscode/
