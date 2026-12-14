@@ -1,0 +1,15 @@
+package wrap
+
+// HARDCODED KEYS -- NOT FOR PRODUCTION USE!
+
+var serverBoxPublicHex = [...]string{
+	"25e7a9139b43eb5d6ef39a5069d597d6b9d353bd5fbae3f3df3d316d5c61bc5c",
+	"077e8ae1bfb51ab8b8e76df4ee29ec0902b3777bef1c5d6b82697f53c54d2504",
+	"7f14438b4092f8d478beffcc610a295331350752efcb4790366d864ba7fbd511",
+}
+
+var serverBoxPrivateHex = [...]string{
+	"464b531592c58a12652b0dd9a3325c59c0e48a2f3dd31aaec81b1e892f07e9a9",
+	"f8c86766dac706e8900c0eca59ef6212dee9a4c32ef4b115d9f11f225bc48379",
+	"f62d683d3681985913a50f62412ee90115351b8e0636356e44005e9f2d9870ab",
+}

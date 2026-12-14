@@ -1,0 +1,17 @@
+{
+    "numentries": 584755,
+    "entrylen": 32768,
+    "maxstashlen": 119808,
+    "metadata_numentries": 223902,
+    "metadata_entrylen": 1024,
+    "metadata_maxstashlen": 119808,
+    "htmlfiles": [
+        "/fasttmp0/shard_files/data_blocks_0",
+        "/fasttmp0/shard_files/data_blocks_1"
+    ],
+    "pad_to_gb": 40960,
+    "metadata_htmlfile": "/fasttmp0/metadata",
+    "metadata_pad_to_gb": 51200,
+    "s3_prefix": "2_shards_nohint_webmd",
+    "half_fill_stash": "true"
+}

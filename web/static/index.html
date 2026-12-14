@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8"/>
+	</head>
+	<body>
+     <!-- to prevent firefox from loading page too soon -->
+		<script src="wasm_exec.js"></script>
+    <script>
+			const go = new Go();
+			WebAssembly.instantiateStreaming(fetch("client.wasm"), go.importObject).then((result) => {
+				go.run(result.instance);
+        setupClient();
+			});
+		</script>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/skeleton.css">
+    <link rel="stylesheet" href="css/custom.css">
+
+    <div class="container">
+      <div class="row">
+        <h1>Lightweb Browser</h1>
+          <div id="directory">
+            <button id="dir-button">Directory</button>
+          </div>
+          <div id="status-bar">
+            <b>Status:</b> <span id="status">Loading JavaScript...</span></div>
+            <div id="browse-frame"> </div>
+          
+      </div>
+    </div>
+
+		<script src="browser.js"></script>
+  </body>
+</html>
+

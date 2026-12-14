@@ -1,0 +1,4 @@
+{
+"keyname": "YOUR-EC2-KEY-PAIR",
+"secret_key_path": "~/.ssh/YOUR-EC2-KEY-PAIR.pem"
+}

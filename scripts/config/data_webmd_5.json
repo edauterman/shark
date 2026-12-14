@@ -1,0 +1,20 @@
+{
+    "numentries": 233902,
+    "entrylen": 32768,
+    "maxstashlen": 409600,
+    "metadata_numentries": 10941,
+    "metadata_entrylen": 1024,
+    "metadata_maxstashlen": 957590,
+    "htmlfiles": [
+        "/fasttmp0/shard_files/data_blocks_0",
+        "/fasttmp0/shard_files/data_blocks_1",
+        "/fasttmp0/shard_files/data_blocks_2",
+        "/fasttmp0/shard_files/data_blocks_3",
+        "/fasttmp0/shard_files/data_blocks_4"
+    ],
+    "pad_to_gb": 51200,
+    "metadata_htmlfile": "/fasttmp0/metadata",
+    "metadata_pad_to_gb": 8745,
+    "s3_prefix": "5_shards_nohint_compressed_webmd",
+    "half_fill_stash": "true"
+}

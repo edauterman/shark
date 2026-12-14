@@ -1,0 +1,9 @@
+.*.swp
+.*.swo
+params/credentials.go
+.venv
+
+# EC2 instance IPs written by the launch scripts
+scripts/config/machines_*.json
+scripts/cc_config/machines_*.json
+scripts/config/pageload_servers_*.json

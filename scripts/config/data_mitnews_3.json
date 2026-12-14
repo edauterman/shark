@@ -1,0 +1,18 @@
+{
+    "numentries": 204286,
+    "entrylen": 32768,
+    "maxstashlen": 119808,
+    "metadata_numentries": 122571,
+    "metadata_entrylen": 1024,
+    "metadata_maxstashlen": 69632,
+    "htmlfiles": [
+        "/fasttmp0/shard_files/data_blocks_0",
+        "/fasttmp0/shard_files/data_blocks_1",
+        "/fasttmp0/shard_files/data_blocks_2"
+    ],
+    "pad_to_gb": 40960,
+    "metadata_htmlfile": "/fasttmp0/metadata",
+    "metadata_pad_to_gb": 1280,
+    "s3_prefix": "3_shards_hint_mitnews",
+    "half_fill_stash": "true"
+}

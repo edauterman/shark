@@ -1,0 +1,8 @@
+{
+"disk_size": 16,
+"region": "us-east-1",
+"placement": "us-east-1f",
+"instance_type": "c7i.large",
+"ami_id": "ami-04b4f1a9cf54c11d0",
+"security": "sg-0c2438ed720f451a1"
+}

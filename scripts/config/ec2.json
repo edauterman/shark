@@ -1,0 +1,14 @@
+{
+"disk_size": 16,
+"region": "us-east-1",
+"placement": "default",
+"leader_instance_type": "i3en.24xlarge",
+"follower_instance_type": "i3en.24xlarge",
+"leader_shard_instance_type": "i3en.3xlarge",
+"follower_shard_instance_type": "i3en.3xlarge",
+"ami_id_x86": "ami-084568db4383264d4",
+"ami_id_arm64": "ami-0c4e709339fa8521a",
+"security": "sg-0c2438ed720f451a1",
+"iops": 1600,
+"throughput": 100
+}
